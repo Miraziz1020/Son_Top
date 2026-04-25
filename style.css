@@ -1,0 +1,64 @@
+* {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,  'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(27, 29, 69);
+    
+}
+
+.box1 {
+    background-color: white;
+    width: 500px;
+    height: 520px;
+    margin: auto;
+    border-radius: 22px;
+    margin-top: 13%;
+}
+
+body {
+        background: linear-gradient(152deg, rgba(38, 145, 212, 1) 0%, rgba(57, 230, 201, 1) 100%);
+        background-repeat: no-repeat;
+        height: 1220px;
+}
+
+h1 {
+    font-size: 41px;
+    color: rgb(27, 29, 69);
+}
+
+.box2 {
+    padding: 4%;
+    width: 450px;
+}
+
+input {
+    width: 380px;
+    max-width: 380px;
+    height: 43px;
+    border-radius: 12px;
+    border: 1px solid grey;
+    font-size: 17px;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.tekshirishBTN {
+    width: 420px;
+    height: 46px;
+    border-radius: 12px;
+    border: 0;
+    font-size: 17px;
+    font-weight: 700; /* Bold */
+    background: rgb(11, 11, 61);
+    color: white;
+}
+
+.QaytaBTN {
+    width: 420px;
+    height: 46px;
+    border-radius: 12px;
+    border: 0;
+    font-size: 17px;
+    font-weight: 700; /* Bold */
+    background: rgb(241, 251, 255);
+    color: rgb(0, 0, 0);
+}
